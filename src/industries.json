@@ -1,0 +1,217 @@
+{
+ "names": [
+  "Information Technology (IT)",
+  "Financial Services / Banking",
+  "Healthcare & Pharma",
+  "Automobile & Auto Components",
+  "Fast Moving Consumer Goods (FMCG)",
+  "Consumer Durables",
+  "Oil, Gas & Consumable Fuels",
+  "Power / Energy",
+  "Metals, Mining & Minerals",
+  "Realty (Real Estate)",
+  "Capital Goods",
+  "Construction & Infrastructure",
+  "Chemicals",
+  "Telecommunication",
+  "Media, Entertainment & Publication",
+  "Consumer Services",
+  "Textiles",
+  "Cement & Construction Materials",
+  "Services",
+  "Utilities",
+  "Forest Materials",
+  "Diversified"
+ ],
+ "industries": [
+  [
+   "Software-Application",
+   "Software-Infrastructure",
+   "Information Technology Services",
+   "Semiconductors",
+   "Semiconductor Equipment & Materials",
+   "Computer Hardware",
+   "Electronic Components",
+   "Scientific & Technical Instruments",
+   "Electronics & Computer Distribution"
+  ],
+  [
+   "Asset Management",
+   "Banks-Diversified",
+   "Banks-Regional",
+   "Capital Markets",
+   "Credit Services",
+   "Financial Conglomerates",
+   "Financial Data & Stock Exchanges",
+   "Insurance Brokers",
+   "Insurance-Diversified",
+   "Insurance-Life",
+   "Insurance-Property & Casualty",
+   "Insurance-Reinsurance",
+   "Insurance-Specialty",
+   "Mortgage Finance",
+   "Shell Companies"
+  ],
+  [
+   "Biotechnology",
+   "Diagnostics & Research",
+   "Drug Manufacturers-General",
+   "Drug Manufacturers-Specialty & Generic",
+   "Health Information Services",
+   "Healthcare Plans",
+   "Medical Care Facilities",
+   "Medical Devices",
+   "Medical Distribution",
+   "Medical Instruments & Supplies",
+   "Pharmaceutical Retailers"
+  ],
+  [
+   "Auto & Truck Dealerships",
+   "Auto Manufacturers",
+   "Auto Parts",
+   "Recreational Vehicles"
+  ],
+  [
+   "Beverages-Brewers",
+   "Beverages-Non-Alcoholic",
+   "Beverages-Wineries & Distilleries",
+   "Confectioners",
+   "Farm Products",
+   "Food Distribution",
+   "Household & Personal Products",
+   "Packaged Foods",
+   "Tobacco"
+  ],
+  [
+   "Consumer Electronics",
+   "Footwear & Accessories",
+   "Furnishings, Fixtures & Appliances",
+   "Leisure",
+   "Luxury Goods"
+  ],
+  [
+   "Oil & Gas Drilling",
+   "Oil & Gas E&P",
+   "Oil & Gas Equipment & Services",
+   "Oil & Gas Integrated",
+   "Oil & Gas Midstream",
+   "Oil & Gas Refining & Marketing",
+   "Utilities-Regulated Gas"
+  ],
+  [
+   "Solar",
+   "Utilities-Diversified",
+   "Utilities-Independent Power Producers",
+   "Utilities-Regulated Electric",
+   "Utilities-Renewable"
+  ],
+  [
+   "Aluminum",
+   "Coking Coal",
+   "Copper",
+   "Gold",
+   "Other Industrial Metals & Mining",
+   "Other Precious Metals & Mining",
+   "Silver",
+   "Steel",
+   "Thermal Coal",
+   "Uranium"
+  ],
+  [
+   "REIT-Diversified",
+   "REIT-Healthcare Facilities",
+   "REIT-Hotel & Motel",
+   "REIT-Industrial",
+   "REIT-Mortgage",
+   "REIT-Office",
+   "REIT-Residential",
+   "REIT-Retail",
+   "REIT-Specialty",
+   "Real Estate Services",
+   "Real Estate-Development",
+   "Real Estate-Diversified",
+   "Residential Construction"
+  ],
+  [
+   "Aerospace & Defense",
+   "Business Equipment & Supplies",
+   "Electrical Equipment & Parts",
+   "Farm & Heavy Construction Machinery",
+   "Industrial Distribution",
+   "Metal Fabrication",
+   "Packaging & Containers",
+   "Pollution & Treatment Controls",
+   "Specialty Industrial Machinery",
+   "Tools & Accessories"
+  ],
+  [
+   "Airports & Air Services",
+   "Engineering & Construction",
+   "Infrastructure Operations"
+  ],
+  [
+   "Agricultural Inputs",
+   "Chemicals",
+   "Specialty Chemicals"
+  ],
+  [
+   "Communication Equipment",
+   "Telecom Services"
+  ],
+  [
+   "Advertising Agencies",
+   "Broadcasting",
+   "Electronic Gaming & Multimedia",
+   "Entertainment",
+   "Internet Content & Information",
+   "Publishing"
+  ],
+  [
+   "Apparel Retail",
+   "Department Stores",
+   "Discount Stores",
+   "Education & Training Services",
+   "Gambling",
+   "Grocery Stores",
+   "Home Improvement Retail",
+   "Internet Retail",
+   "Lodging",
+   "Personal Services",
+   "Resorts & Casinos",
+   "Restaurants",
+   "Specialty Retail",
+   "Travel Services"
+  ],
+  [
+   "Apparel Manufacturing",
+   "Textile Manufacturing"
+  ],
+  [
+   "Building Materials",
+   "Building Products & Equipment"
+  ],
+  [
+   "Airlines",
+   "Consulting Services",
+   "Integrated Freight & Logistics",
+   "Marine Shipping",
+   "Railroads",
+   "Rental & Leasing Services",
+   "Security & Protection Services",
+   "Specialty Business Services",
+   "Staffing & Employment Services",
+   "Trucking"
+  ],
+  [
+   "Utilities-Regulated Water",
+   "Waste Management"
+  ],
+  [
+   "Lumber & Wood Production",
+   "Paper & Paper Products"
+  ],
+  [
+   "Conglomerates"
+  ]
+ ]
+}

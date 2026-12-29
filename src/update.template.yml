@@ -1,0 +1,37 @@
+# Collects the newest prices of all US shares once a day, so that the page updates itself.
+# It writes one small file for each new trading day into the folder "daily" of this repository.
+name: Daily US prices
+
+on:
+  schedule:
+    - cron: "23 5 * * *"    # 10:53 in India
+    - cron: "47 9 * * *"    # 15:17 in India, in case the first run came too early
+  workflow_dispatch:        # the "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency: daily-prices
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install duckdb
+      - name: Collect new trading days
+        run: |
+          cat > /tmp/update_days.py <<'END_OF_PYTHON'
+          PYTHON_CODE
+          END_OF_PYTHON
+          python /tmp/update_days.py daily
+      - name: Save them in the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daily
+          git diff --cached --quiet || (git commit -m "Prices up to $(ls daily | grep -E '^[0-9]{4}-' | tail -1 | cut -c1-10)" && git pull --rebase && git push)
