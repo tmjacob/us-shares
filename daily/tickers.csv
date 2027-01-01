@@ -189,6 +189,7 @@ AEHL,Nasdaq,C,Building Products & Equipment,1470683,Antelope Enterprise Holdings
 AEHR,Nasdaq,C,Semiconductor Equipment & Materials,1040470,AEHR TEST SYSTEMS
 AEI,Nasdaq,C,Real Estate-Development,1750106,Alset Inc.
 AEIS,Nasdaq,C,Electrical Equipment & Parts,927003,ADVANCED ENERGY INDUSTRIES INC
+AELKY,OTC,C,Aerospace & Defense,2110583,ASELSAN Elektronik Sanayi ve Ticaret Anonim Sirketi/ADR
 AEM,NYSE,C,Gold,2809,AGNICO EAGLE MINES LTD
 AEMD,Nasdaq,C,Medical Devices,882291,AETHLON MEDICAL INC
 AEMRF,OTC,C,,2809,AGNICO EAGLE MINES LTD
@@ -418,6 +419,7 @@ ALTG-PA,NYSE,P,Industrial Distribution,1759824,ALTA EQUIPMENT GROUP INC.
 ALTI,Nasdaq,C,Asset Management,1838615,"AlTi Global, Inc."
 ALTO,Nasdaq,C,Specialty Chemicals,778164,"Alto Ingredients, Inc."
 ALTUF,OTC,C,Oil & Gas E&P,1977971,Altura Energy Corp.
+ALTX,OTC,C,Oil & Gas E&P,775057,ALTEX INDUSTRIES INC
 ALUB,NYSE,C,Shell Companies,2041493,Alussa Energy Acquisition Corp. II
 ALUB-UN,NYSE,W,Shell Companies,2041493,Alussa Energy Acquisition Corp. II
 ALUB-WT,NYSE,W,,2041493,Alussa Energy Acquisition Corp. II
@@ -1181,6 +1183,7 @@ BLW,NYSE,C,Asset Management,1233681,BLACKROCK Ltd DURATION INCOME TRUST
 BLX,NYSE,C,Banks-Regional,890541,"BLADEX, INC."
 BLZE,Nasdaq,C,Software-Infrastructure,1462056,"Backblaze, Inc."
 BLZR,Nasdaq,C,Shell Companies,2075310,Trailblazer Acquisition Corp.
+BLZRU,Nasdaq,W,Shell Companies,2075310,Trailblazer Acquisition Corp.
 BLZRW,Nasdaq,W,,2075310,Trailblazer Acquisition Corp.
 BMA,NYSE,C,Banks-Regional,1347426,Macro Bank Inc.
 BMBL,Nasdaq,C,Internet Content & Information,1830043,Bumble Inc.
@@ -1317,6 +1320,7 @@ BRVE,Nasdaq,C,Biotechnology,2131524,"Braveheart Bio, Inc."
 BRVMF,OTC,C,Other Precious Metals & Mining,1913288,Bravo Mining Corp.
 BRVO,OTC,C,Entertainment,1444839,Bravo Multinational Inc.
 BRW,NYSE,C,Asset Management,826020,Saba Capital Income & Opportunities Fund
+BRWC,OTC,C,Education & Training Services,1873213,Birdie Win Corp
 BRX,NYSE,C,REIT-Retail,1581068,Brixmor Property Group Inc.
 BRZE,Nasdaq,C,Software-Application,1676238,"Braze, Inc."
 BSAA,Nasdaq,C,Shell Companies,2051587,BEST SPAC I Acquisition Corp.
@@ -1810,6 +1814,7 @@ CMCT,Nasdaq,C,REIT-Office,908311,Creative Media & Community Trust Corp
 CMDB,NYSE,C,Marine Shipping,2033535,Costamare Bulkers Holdings Ltd
 CME,Nasdaq,C,Financial Data & Stock Exchanges,1156375,CME GROUP INC.
 CMG,NYSE,C,Restaurants,1058090,CHIPOTLE MEXICAN GRILL INC
+CMGHF,OTC,C,Farm Products,1169760,CHAODA MODERN AGRICULTURE HOLDINGS LTD /FI
 CMI,NYSE,C,Specialty Industrial Machinery,26172,CUMMINS INC
 CMMB,Nasdaq,C,Biotechnology,1534248,Chemomab Therapeutics Ltd.
 CMND,Nasdaq,C,Biotechnology,1892500,Clearmind Medicine Inc.
@@ -1996,6 +2001,7 @@ CRBG,NYSE,C,Asset Management,1889539,"Corebridge Financial, Inc."
 CRBP,Nasdaq,C,Biotechnology,1595097,"Corbus Pharmaceuticals Holdings, Inc."
 CRBU,Nasdaq,C,Biotechnology,1619856,"Caribou Biosciences, Inc."
 CRC,NYSE,C,Oil & Gas E&P,1609253,California Resources Corp
+CRCE,OTC,C,Oil & Gas E&P,1911467,"Circle Energy, Inc./NV"
 CRCL,NYSE,C,Capital Markets,1876042,"Circle Internet Group, Inc."
 CRCT,Nasdaq,C,Computer Hardware,1828962,"Cricut, Inc."
 CRCUF,OTC,C,Gold,868822,Canagold Resources Ltd.
@@ -2046,6 +2052,7 @@ CRVO,Nasdaq,C,Biotechnology,1053691,CervoMed Inc.
 CRVS,Nasdaq,C,Biotechnology,1626971,"Corvus Pharmaceuticals, Inc."
 CRVW,OTC,C,Health Information Services,1377149,CareView Communications Inc
 CRWD,Nasdaq,C,Software-Infrastructure,1535527,"CrowdStrike Holdings, Inc."
+CRWE,OTC,C,Advertising Agencies,1103833,"Crown Equity Holdings, Inc."
 CRWS,Nasdaq,C,"Furnishings, Fixtures & Appliances",25895,CROWN CRAFTS INC
 CRWV,Nasdaq,C,Software-Infrastructure,1769628,"CoreWeave, Inc."
 CSAI,Nasdaq,C,Software-Infrastructure,1709628,"CLOUDASTRUCTURE, INC."
@@ -2179,6 +2186,7 @@ CXW,NYSE,C,Security & Protection Services,1070985,"CoreCivic, Inc."
 CYAB,Nasdaq,C,Software-Infrastructure,2032341,"CYABRA, INC."
 CYAN,OTC,C,Packaged Foods,768408,CYANOTECH CORP
 CYATY,OTC,C,Electrical Equipment & Parts,2070829,"Contemporary Amperex Technology Co., Limited/ADR"
+CYCL,OTC,C,Shell Companies,2077135,"Cycclone, Inc."
 CYCU,Nasdaq,C,Information Technology Services,1868419,"Cycurion, Inc."
 CYCUW,Nasdaq,W,,1868419,"Cycurion, Inc."
 CYD,NYSE,C,Auto Manufacturers,932695,CHINA YUCHAI INTERNATIONAL LTD
@@ -2918,6 +2926,7 @@ FDGX,Nasdaq,C,Shell Companies,2068454,First Digital Acquisition Corp Ltd.
 FDGXU,Nasdaq,W,Shell Companies,2068454,First Digital Acquisition Corp Ltd.
 FDGXW,Nasdaq,W,,2068454,First Digital Acquisition Corp Ltd.
 FDMM,Nasdaq,C,Shell Companies,2129659,Freedom Metals Acquisition Corp.
+FDMMU,Nasdaq,W,Shell Companies,2129659,Freedom Metals Acquisition Corp.
 FDMMW,Nasdaq,W,,2129659,Freedom Metals Acquisition Corp.
 FDMT,Nasdaq,C,Biotechnology,1650648,"4D Molecular Therapeutics, Inc."
 FDS,NYSE,C,Financial Data & Stock Exchanges,1013237,FACTSET RESEARCH SYSTEMS INC
@@ -3012,6 +3021,7 @@ FIX,NYSE,C,Engineering & Construction,1035983,COMFORT SYSTEMS USA INC
 FIZZ,Nasdaq,C,Beverages-Non-Alcoholic,69891,NATIONAL BEVERAGE CORP
 FJDI,Nasdaq,C,Shell Companies,2094712,ARC Group Securities Acquisition I
 FJDIR,Nasdaq,W,,2094712,ARC Group Securities Acquisition I
+FJDIU,Nasdaq,W,Shell Companies,2094712,ARC Group Securities Acquisition I
 FJDIW,Nasdaq,W,,2094712,ARC Group Securities Acquisition I
 FJET,NYSE,C,Aerospace & Defense,1947016,"Starfighters Space, Inc."
 FKURF,OTC,C,Conglomerates,2043424,Fujikura Ltd/ADR
@@ -3184,6 +3194,7 @@ FSBC,Nasdaq,C,Banks-Regional,1275168,FIVE STAR BANCORP
 FSBW,Nasdaq,C,Banks-Regional,1530249,"FS Bancorp, Inc."
 FSCO,NYSE,C,Asset Management,1568194,FS Credit Opportunities Corp.
 FSHP,Nasdaq,C,Shell Companies,1850059,Flag Ship Acquisition Corp
+FSHPR,Nasdaq,W,,1850059,Flag Ship Acquisition Corp
 FSHPU,Nasdaq,W,Shell Companies,1850059,Flag Ship Acquisition Corp
 FSI,NYSE,C,Specialty Chemicals,1069394,FLEXIBLE SOLUTIONS INTERNATIONAL INC
 FSK,NYSE,C,Asset Management,1422183,FS KKR Capital Corp
@@ -3431,6 +3442,7 @@ GIS,NYSE,C,Packaged Foods,40704,GENERAL MILLS INC
 GITS,Nasdaq,C,Internet Content & Information,1911545,"Global Interactive Technologies, Inc."
 GIW,Nasdaq,C,Shell Companies,2080019,GigCapital8 Corp.
 GIWWR,Nasdaq,W,,2080019,GigCapital8 Corp.
+GIWWU,Nasdaq,W,Shell Companies,2080019,GigCapital8 Corp.
 GIX,Nasdaq,C,Shell Companies,2098712,GigCapital9 Corp.
 GIXI,Nasdaq,C,Software-Infrastructure,1782265,Gix Internet Ltd.
 GIXXR,Nasdaq,W,,2098712,GigCapital9 Corp.
@@ -3582,6 +3594,7 @@ GRDX,Nasdaq,C,Biotechnology,1604191,GridAI Power Corp.
 GREH,OTC,C,Drug Manufacturers-Specialty & Generic,1084937,Green Rain Energy Holdings Inc.
 GRF,NYSE,C,Asset Management,850027,"EAGLE CAPITAL GROWTH FUND, INC."
 GRFS,Nasdaq,C,Drug Manufacturers-General,1438569,Grifols SA
+GRHI,OTC,C,Software-Infrastructure,894501,"GOLD ROCK HOLDINGS, INC."
 GRI,Nasdaq,C,Biotechnology,1824293,"GRI Bio, Inc."
 GRLF,OTC,C,Tobacco,915661,GREEN LEAF INNOVATIONS INC
 GRLMF,OTC,C,Other Industrial Metals & Mining,2055938,GreenLight Metals Inc.
@@ -4429,6 +4442,7 @@ KBSX,Nasdaq,C,Leisure,2014254,FST Corp.
 KC,Nasdaq,C,Software-Application,1795589,Kingsoft Cloud Holdings Ltd
 KCHV,Nasdaq,C,Shell Companies,2053799,Kochav Defense Acquisition Corp.
 KCHVR,Nasdaq,W,,2053799,Kochav Defense Acquisition Corp.
+KCHVU,Nasdaq,W,Shell Companies,2053799,Kochav Defense Acquisition Corp.
 KCLHF,OTC,C,,1795589,Kingsoft Cloud Holdings Ltd
 KCRD,OTC,C,Software-Infrastructure,1696025,"Kindcard, Inc."
 KD,NYSE,C,Information Technology Services,1867072,"Kyndryl Holdings, Inc."
@@ -4579,6 +4593,7 @@ KUST,Nasdaq,C,Entertainment,1342958,"KUSTOM ENTERTAINMENT, INC."
 KVAWF,OTC,C,,1889983,Keen Vision Acquisition Corp.
 KVHI,Nasdaq,C,Telecom Services,1007587,KVH INDUSTRIES INC \DE\
 KVYO,NYSE,C,Software-Application,1835830,"Klaviyo, Inc."
+KWIK,OTC,C,Software-Application,1884164,"KwikClick, Inc."
 KWR,NYSE,C,Specialty Chemicals,81362,QUAKER CHEMICAL CORP
 KWY,NYSE,C,Asset Management,1072627,KINGSWAY Corp
 KXHCF,OTC,C,Semiconductors,2053383,Kioxia Holdings Corporation/ADR
@@ -4807,6 +4822,7 @@ LPBBU,Nasdaq,W,Shell Companies,2023676,Launch Two Acquisition Corp.
 LPBBW,Nasdaq,W,,2023676,Launch Two Acquisition Corp.
 LPCN,Nasdaq,C,Biotechnology,1535955,Lipocine Inc.
 LPCV,Nasdaq,C,Shell Companies,2083728,Launchpad Cadenza Acquisition Corp I
+LPCVU,Nasdaq,W,Shell Companies,2083728,Launchpad Cadenza Acquisition Corp I
 LPCVW,Nasdaq,W,,2083728,Launchpad Cadenza Acquisition Corp I
 LPG,NYSE,C,Oil & Gas Midstream,1596993,DORIAN LPG LTD.
 LPGCY,OTC,C,Luxury Goods,2068440,Laopu Gold Co. Ltd./ADR
@@ -5076,6 +5092,7 @@ MGNX,Nasdaq,C,Biotechnology,1125345,MACROGENICS INC
 MGRC,Nasdaq,C,Rental & Leasing Services,752714,MCGRATH RENTCORP
 MGRT,Nasdaq,C,Information Technology Services,2033377,Mega Fortune Co Ltd
 MGRX,Nasdaq,C,Health Information Services,1938046,"MANGOCEUTICALS, INC."
+MGSD,OTC,C,,2003750,"Maitong Sunshine Cultural Development Co., Ltd"
 MGTE,OTC,C,Railroads,1965052,Marblegate Capital Corp
 MGTEW,OTC,C,,1965052,Marblegate Capital Corp
 MGTI,OTC,C,Capital Markets,1001601,"MGT CAPITAL INVESTMENTS, INC."
@@ -5422,6 +5439,7 @@ NARA,Nasdaq,C,Banks-Regional,2138186,"Narragansett Bancorp, Inc."
 NASC,OTC,C,Drug Manufacturers-Specialty & Generic,1509957,Can B Corp
 NAT,NYSE,C,Oil & Gas Midstream,1000177,NORDIC AMERICAN TANKERS Ltd
 NATL,NYSE,C,Software-Application,1974138,NCR Atleos Corp
+NATNF,OTC,C,Gold,2096533,Nation Gold Corp.
 NATR,Nasdaq,C,Packaged Foods,275053,NATURES SUNSHINE PRODUCTS INC
 NAUT,Nasdaq,C,Biotechnology,1808805,"Nautilus Biotechnology, Inc."
 NAVI,Nasdaq,C,Credit Services,2152623,"Navient Holdings, Inc."
@@ -5440,6 +5458,7 @@ NBP,Nasdaq,C,Biotechnology,1778016,NovaBridge Biosciences
 NBR,NYSE,C,Oil & Gas Drilling,1163739,NABORS INDUSTRIES LTD
 NBRG,Nasdaq,C,Shell Companies,1918414,Newbridge Acquisition Ltd
 NBRGR,Nasdaq,W,,1918414,Newbridge Acquisition Ltd
+NBRGU,Nasdaq,W,Shell Companies,1918414,Newbridge Acquisition Ltd
 NBTB,Nasdaq,C,Banks-Regional,790359,NBT BANCORP INC
 NBTX,Nasdaq,C,Biotechnology,1760854,Nanobiotix S.A.
 NBXG,NYSE,C,Asset Management,1843181,Neuberger Next Generation Connectivity Fund Inc.
@@ -5924,6 +5943,7 @@ OIG,Nasdaq,C,Insurance-Property & Casualty,2124472,Orion180 Insurance Group Inc.
 OII,NYSE,C,Oil & Gas Equipment & Services,73756,OCEANEERING INTERNATIONAL INC
 OIM,Nasdaq,C,Shell Companies,2088325,OneIM Acquisition Corp.
 OIMAU,Nasdaq,W,Shell Companies,2088325,OneIM Acquisition Corp.
+OIMAW,Nasdaq,W,,2088325,OneIM Acquisition Corp.
 OIO,Nasdaq,C,Waste Management,1957538,OIO Group
 OIOWW,Nasdaq,W,,1957538,OIO Group
 OIS,NYSE,C,Oil & Gas Equipment & Services,1121484,"OIL STATES INTERNATIONAL, INC"
@@ -6304,6 +6324,7 @@ PHXE-P,NYSE,P,,1818643,"Phoenix Energy One, LLC"
 PHYS,NYSE,C,Asset Management,1477049,Sprott Physical Gold Trust
 PI,Nasdaq,C,Semiconductors,1114995,IMPINJ INC
 PICS,Nasdaq,C,Software-Infrastructure,1841644,PicS N.V.
+PIFMF,OTC,C,Packaged Foods,1445211,"Indofood Sukses Makmur, Tbk"
 PII,NYSE,C,Recreational Vehicles,931015,Polaris Inc.
 PIII,Nasdaq,C,Medical Care Facilities,1832511,P3 Health Partners Inc.
 PIM,NYSE,C,Asset Management,830622,FRANKLIN MASTER INTERMEDIATE INCOME TRUST
@@ -6746,6 +6767,7 @@ REAX,Nasdaq,C,Real Estate Services,2136387,Real REMAX Group Inc.
 REBN,Nasdaq,C,Restaurants,1707910,"Reborn Coffee, Inc."
 RECT,Nasdaq,C,Specialty Retail,1995116,Rectitude Holdings Ltd.
 RECX,OTC,C,Recreational Vehicles,2126221,"Recreatives Industries, Inc."
+REDW,OTC,C,Banks-Regional,942895,REDWOOD FINANCIAL INC /MN/
 REED,NYSE,C,Beverages-Non-Alcoholic,1140215,"REED'S, INC."
 REEMF,OTC,C,Other Industrial Metals & Mining,1419806,RARE ELEMENT RESOURCES LTD
 REEWF,OTC,C,,1889112,Cartesian Growth Corp II
@@ -7147,6 +7169,7 @@ SCLX,Nasdaq,C,Drug Manufacturers-General,1820190,Scilex Holding Co
 SCLXW,Nasdaq,W,,1820190,Scilex Holding Co
 SCM,NYSE,C,Asset Management,1551901,Stellus Capital Investment Corp
 SCMWY,OTC,C,Telecom Services,1069336,SWISSCOM AG
+SCND,OTC,C,Scientific & Technical Instruments,87802,SCIENTIFIC INDUSTRIES INC
 SCNI,Nasdaq,C,Biotechnology,1611747,Scinai Immunotherapeutics Ltd.
 SCNLF,OTC,C,Biotechnology,2141116,Scancell Holdings plc
 SCNX,Nasdaq,C,Pharmaceutical Retailers,1382574,"Scienture Holdings, Inc."
@@ -7264,6 +7287,7 @@ SHFH,OTC,C,Pharmaceutical Retailers,2032609,Scientist Home Future Health Ltd
 SHFS,OTC,C,Banks-Regional,1854963,"SHF Holdings, Inc."
 SHG,NYSE,C,Banks-Regional,1263043,SHINHAN FINANCIAL GROUP CO LTD
 SHGI,OTC,C,Building Products & Equipment,1874138,"Sparx Holdings Group, Inc."
+SHILY,OTC,C,,2111790,Shanghai Iluvatar CoreX Semiconductor Co Ltd/ADR
 SHIM,Nasdaq,C,Engineering & Construction,1887944,Shimmick Corp
 SHIP,Nasdaq,C,Marine Shipping,1448397,Seanergy Maritime Holdings Corp.
 SHLAF,OTC,C,Specialty Industrial Machinery,1655190,Schindler Holding AG/ADR
@@ -7284,6 +7308,7 @@ SHOT,Nasdaq,C,Shell Companies,2104879,RMG ML Sports Holdings
 SHOTR,Nasdaq,W,,2104879,RMG ML Sports Holdings
 SHOTU,Nasdaq,W,Shell Companies,2104879,RMG ML Sports Holdings
 SHPH,Nasdaq,C,Drug Manufacturers-Specialty & Generic,1757499,"Shuttle Pharmaceuticals Holdings, Inc."
+SHTPY,OTC,C,Medical Instruments & Supplies,2018852,SCHOTT Pharma AG & Co. KGaA/ADR
 SHW,NYSE,C,Specialty Chemicals,89800,SHERWIN WILLIAMS CO
 SIBN,Nasdaq,C,Medical Devices,1459839,"SI-BONE, Inc."
 SICOF,OTC,C,Other Industrial Metals & Mining,2117702,Silverco Mining Ltd.
@@ -7304,6 +7329,7 @@ SILO,Nasdaq,C,Software-Application,1514183,"Silo Pharma, Inc."
 SILS,OTC,C,Other Precious Metals & Mining,90391,SILVER SCOTT MINES INC
 SIM,NYSE,C,Steel,887153,"GRUPO SIMEC, S.A.B. de C.V."
 SIMA,Nasdaq,C,Shell Companies,2014982,SIM Acquisition Corp. I
+SIMAU,Nasdaq,W,Shell Companies,2014982,SIM Acquisition Corp. I
 SIMAW,Nasdaq,W,,2014982,SIM Acquisition Corp. I
 SIMO,Nasdaq,C,Semiconductors,1329394,Silicon Motion Technology CORP
 SIND,NYSE,C,Other Precious Metals & Mining,2096861,Sinda Ltd.
@@ -7575,6 +7601,7 @@ SRI,NYSE,C,Auto Parts,1043337,STONERIDGE INC
 SRKZF,OTC,C,Other Industrial Metals & Mining,1723455,SKY GOLD CORP.
 SRL,NYSE,C,Capital Markets,16859,Scully Royalty Ltd.
 SRLZF,OTC,C,Other Industrial Metals & Mining,861972,Salazar Resources Ltd
+SRMX,OTC,C,Scientific & Technical Instruments,841533,"SADDLE RANCH MEDIA, INC."
 SRPT,Nasdaq,C,Biotechnology,873303,"Sarepta Therapeutics, Inc."
 SRRK,Nasdaq,C,Biotechnology,1727196,Scholar Rock Holding Corp
 SRTA,Nasdaq,C,Medical Care Facilities,1779128,"Strata Critical Medical, Inc."
@@ -7675,6 +7702,7 @@ STXS,NYSE,C,Medical Instruments & Supplies,1289340,"Stereotaxis, Inc."
 STZ,NYSE,C,Beverages-Brewers,16918,"CONSTELLATION BRANDS, INC."
 SU,NYSE,C,Oil & Gas Integrated,311337,SUNCOR ENERGY INC
 SUGP,Nasdaq,C,Security & Protection Services,1969863,SU Group Holdings Ltd
+SUGRF,OTC,C,Confectioners,1996493,Sucro Ltd
 SUI,NYSE,C,REIT-Residential,912593,SUN COMMUNITIES INC
 SUIC,OTC,C,Information Technology Services,1394108,SUIC Worldwide Holdings Ltd.
 SUIG,Nasdaq,C,Credit Services,1425355,SUI Group Holdings Ltd.
@@ -7754,6 +7782,7 @@ SYIN,OTC,C,Shell Companies,1292490,"Synbio International, Inc."
 SYK,NYSE,C,Medical Devices,310764,STRYKER CORP
 SYM,Nasdaq,C,Specialty Industrial Machinery,1837240,Symbotic Inc.
 SYNA,Nasdaq,C,Semiconductors,817720,SYNAPTICS Inc
+SYNSY,OTC,C,Chemicals,2004340,Syensqo SA/ADR
 SYNX,NYSE,C,Communication Equipment,1976443,Silynxcom Ltd.
 SYPR,Nasdaq,C,Auto Parts,864240,SYPRIS SOLUTIONS INC
 SYRA,OTC,C,Medical Care Facilities,1922335,Syra Health Corp
@@ -7804,6 +7833,7 @@ TBCVW,Nasdaq,W,,2140030,"Thunder Bridge Capital Partners V, Ltd."
 TBI,NYSE,C,Staffing & Employment Services,768899,"TrueBlue, Inc."
 TBLA,Nasdaq,C,Internet Content & Information,1840502,Taboola.com Ltd.
 TBLD,Nasdaq,C,Asset Management,1820378,Thornburg Income Builder Opportunities Trust
+TBLLF,OTC,C,Gold,1854257,Tombill Mines Ltd
 TBN,NYSE,C,Oil & Gas E&P,1997652,Tamboran Resources Corp
 TBNGY,OTC,C,Thermal Coal,1489088,PT Bukit Asam Tbk/ADR
 TBTC,OTC,C,Resorts & Casinos,1090396,TABLE TRAC INC
@@ -8397,10 +8427,11 @@ VFSWW,Nasdaq,W,,1913510,VinFast Auto Ltd.
 VG,NYSE,C,Oil & Gas Midstream,2007855,"Venture Global, Inc."
 VGAS,Nasdaq,C,Utilities-Renewable,1841425,"Verde Clean Fuels, Inc."
 VGASW,Nasdaq,W,,1841425,"Verde Clean Fuels, Inc."
+VGES,OTC,C,Personal Services,1746119,Vanguard Green Investment Ltd
 VGI,NYSE,C,Asset Management,1528811,Virtus Global Multi-Sector Income Fund
 VGM,NYSE,C,Asset Management,880892,Invesco Trust for Investment Grade Municipals
 VGNT,NYSE,C,Auto Parts,2078008,Versigent PLC
-VGTHY,OTC,C,,2131322,"Victory Giant Technology (HuiZhou) Co., Ltd./ADR"
+VGTHY,OTC,C,Electronic Components,2131322,"Victory Giant Technology (HuiZhou) Co., Ltd./ADR"
 VGTK,OTC,C,Specialty Industrial Machinery,1309082,"Viking Global Technologies, Inc."
 VGZ,NYSE,C,Gold,783324,VISTA GOLD CORP
 VHC,Nasdaq,C,Software-Infrastructure,1082324,VirnetX Holding Corp
@@ -8775,6 +8806,7 @@ XAIR,Nasdaq,C,Medical Devices,1641631,"Beyond Air, Inc."
 XBIO,Nasdaq,C,Biotechnology,1534525,"Xenetic Biosciences, Inc."
 XBIT,Nasdaq,C,Biotechnology,1626878,XBiotech Inc.
 XBP,Nasdaq,C,Software-Infrastructure,1839530,"XBP Global Holdings, Inc."
+XBPEW,Nasdaq,W,,1839530,"XBP Global Holdings, Inc."
 XCBE,Nasdaq,C,Shell Companies,2083493,X3 Acquisition Corp. Ltd.
 XCBEU,Nasdaq,W,Shell Companies,2083493,X3 Acquisition Corp. Ltd.
 XCBEW,Nasdaq,W,,2083493,X3 Acquisition Corp. Ltd.
