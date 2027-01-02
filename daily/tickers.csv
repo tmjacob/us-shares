@@ -270,9 +270,7 @@ AGXXF,OTC,C,Waste Management,2147869,AGILYX ASA / ADR
 AGYS,Nasdaq,C,Software-Application,78749,AGILYSYS INC
 AHCO,Nasdaq,C,Medical Devices,1725255,AdaptHealth Corp.
 AHG,Nasdaq,C,Medical Distribution,1702318,Akso Health Group
-AHL-PD,NYSE,P,Insurance-Property & Casualty,1267395,ASPEN INSURANCE HOLDINGS LTD
 AHL-PE,NYSE,P,Insurance-Property & Casualty,1267395,ASPEN INSURANCE HOLDINGS LTD
-AHL-PF,NYSE,P,,1267395,ASPEN INSURANCE HOLDINGS LTD
 AHMA,Nasdaq,C,Travel Services,2010959,AMBITIONS ENTERPRISE MANAGEMENT CO. L.L.C
 AHNRF,OTC,C,Other Precious Metals & Mining,1304409,ATHENA GOLD CORP
 AHR,NYSE,C,REIT-Healthcare Facilities,1632970,"American Healthcare REIT, Inc."
@@ -3341,6 +3339,7 @@ GDC,Nasdaq,C,Electronic Gaming & Multimedia,1641398,GD Culture Group Ltd
 GDDY,NYSE,C,Software-Infrastructure,1609711,GoDaddy Inc.
 GDERF,OTC,C,Drug Manufacturers-Specialty & Generic,2021390,Galderma Group AG/ADR
 GDEV,Nasdaq,C,Electronic Gaming & Multimedia,1848739,GDEV Inc.
+GDGIF,OTC,C,Gold,2027037,"Gemdale Gold, Inc"
 GDHG,Nasdaq,C,Leisure,1928340,GOLDEN HEAVEN GROUP HOLDINGS LTD.
 GDL,NYSE,C,Asset Management,1378701,GDL FUND
 GDO,NYSE,C,Asset Management,1472341,WESTERN ASSET GLOBAL CORPORATE OPPORTUNITY FUND INC.
@@ -3742,6 +3741,7 @@ HBM,NYSE,C,Copper,1322422,Hudbay Minerals Inc.
 HBNB,Nasdaq,C,Real Estate Services,2054507,Hotel101 Global Holdings Corp.
 HBNC,Nasdaq,C,Banks-Regional,706129,HORIZON BANCORP INC /IN/
 HBT,Nasdaq,C,Banks-Regional,775215,"HBT Financial, Inc."
+HBUV,OTC,C,Real Estate Services,1639068,Hubilu Venture Corp
 HCA,NYSE,C,Medical Care Facilities,860730,"HCA Healthcare, Inc."
 HCAC,Nasdaq,C,Shell Companies,2079013,Hall Chadwick Acquisition Corp
 HCACR,Nasdaq,W,,2079013,Hall Chadwick Acquisition Corp
@@ -8169,6 +8169,7 @@ TTEC,Nasdaq,C,Information Technology Services,1013880,"TTEC Holdings, Inc."
 TTEK,Nasdaq,C,Engineering & Construction,831641,TETRA TECH INC
 TTGT,Nasdaq,C,Information Technology Services,2018064,"TechTarget, Inc."
 TTI,NYSE,C,Oil & Gas Equipment & Services,844965,TETRA TECHNOLOGIES INC
+TTIPF,OTC,C,Biotechnology,1877778,"Thiogenesis Therapeutics, Corp."
 TTMI,Nasdaq,C,Electronic Components,1116942,TTM TECHNOLOGIES INC
 TTMSF,OTC,C,Other Industrial Metals & Mining,2132461,Titiminas Silver Inc.
 TTRX,Nasdaq,C,Biotechnology,2023016,Turn Therapeutics Inc.
